@@ -1,3 +1,8 @@
+> **📦 本仓库已归档迁移（2026-12-03）**  
+> 本早期版本已合并至持续维护的主仓：**[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)** 与 **[hyai-dev/ai-subscription-guide](https://github.com/hyai-dev/ai-subscription-guide)**。最新在售目录与规则以 [payforgpt.com/price](https://payforgpt.com/price) 为准。
+
+---
+
 # ChatGPT 与 Codex：套餐选择、购买核对和问题排查
 
 复核日期：2026-09-17。
